@@ -1,0 +1,15 @@
+{
+  "name": "av-hw-ci-crash",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.mjs"
+  },
+  "dependencies": {
+    "node-av": "^5.0.2"
+  }
+}
